@@ -1,0 +1,75 @@
+console.log("Hello, this is my first JS file!");
+
+// Variables
+// Declare variables using let, var or const
+
+// Var
+var name = "Jazirah";
+name = "Doe";
+console.log(name);
+
+//let
+let age=30;
+age=31;
+console.log(age);
+
+//const
+const pie=3.14;
+console.log(pie);
+
+// Data Types
+// String (You can use single or double quotes)
+let greeting = "How are you?"
+console.log(greeting);
+
+// Number (integer or float)
+// Integer
+let year = "2024";
+console.log(year);
+//float
+let price = 19.99;
+console.log(price);
+
+//Boolean (true or false)
+let isLoggedin = true;
+console.log(isLoggedin);
+
+//Undefined (variable declared but not assigned)
+let notAssigned;
+console.log(notAssigned);
+
+// Null (explicity no value)
+let emptyvalue = null;
+console.log(emptyvalue);
+
+// Objects
+let person = {
+    firstname: "Jazirah",
+    lastname: "Doe",
+    age: 25,
+    isStudent: false
+}
+console.log(person);
+
+// Arrays
+let fruits = ["Apple", "Banana", "Orange"]
+console.log(fruits);
+
+let numbers = [1, 2, 3, 4, 5];
+console.log(numbers);
+
+let mixedArray = [1, "Hello", true, null];
+console.log(mixedArray);
+
+//Concatenation
+let surname = "Smith";
+let givenName = "Nasozi";
+const fullName = surname + " " + givenName;
+const nameStatement = "My name is"+ " " + surname + " " + givenName;
+console.log(fullName);
+console.log(nameStatement);
+
+
+
+
+
