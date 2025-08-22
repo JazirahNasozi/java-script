@@ -69,7 +69,79 @@ const nameStatement = "My name is"+ " " + surname + " " + givenName;
 console.log(fullName);
 console.log(nameStatement);
 
+//Conditional Statements
+let score;
+score = 50;
+//let condition = score > 50;
+//if (condition)
+if (score >= 50) {
+// code to be executed if condition is true
+console.log("You Passed")
+} else {
+    // code to be executed if condition is false
+    console.log("You Failed");
+}
+// Comparison Operaters
+// Equal to (==) and strict Equal to (===)
+let value;
+value = "10"
+if ( value === 10) {
+    console.log("True, they are equal"); // This will not excecute  
+}
+if ( value == 10) {
+    console.log("True, they are equal");
+}
 
+// Not Equal to (!=) and Strict Not Equal to (!==)
+let val;
+val = 20;
+if (val != "20") {
+    console.log("True, they are not equal"); // This will not execute   
+}
+if (val !== "20") {
+    console.log("True, they are not equal");    
+}
+
+//More than two conditions
+let nun;
+nun = 75;
+if (nun >= 95) {
+    console.log("Grade A");
+} else if (nun >=85) {
+    console.log("Grade B");
+    
+} else if (nun >=75) {
+    console.log("Grade C");
+    
+} else {
+  console.log("You have failed");    
+}
+
+//Functions
+// Function Declarations
+function functionName(params) {
+   console.log("This is a function declaration"); 
+}
+// call a function
+functionName();
+
+// Function with parameters
+function greet(name, age) {
+    console.log("Hello, my name is " + name + " and I am " + age + " years old.");
+}
+ greet("Brenda", 11);
+ greet("Jazirah", 22);
+ greet("Isma");
+
+ // Function with return value
+ function add(a, b) {
+    return a +b;
+ }
+ console.log(add(2, 3));
+ console.log(add(378, 678))
+ console.log(add(99, 7));
+ 
+ 
 
 
 
